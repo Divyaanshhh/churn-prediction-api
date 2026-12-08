@@ -1,0 +1,11 @@
+[theme]
+base = "dark"
+primaryColor = "#8B7CFF"
+backgroundColor = "#0B1020"
+secondaryBackgroundColor = "#151C33"
+textColor = "#E8ECF8"
+borderColor = "#2A3354"
+baseRadius = "0.8rem"
+
+[browser]
+gatherUsageStats = false
