@@ -92,3 +92,6 @@ data/                Dataset and its licence
 
 ## Data
 [IBM/telco-customer-churn-on-icp4d](https://github.com/IBM/telco-customer-churn-on-icp4d), Apache 2.0 (see `data/LICENSE`).
+
+## License
+Code is MIT licensed (see `LICENSE`). Datasets and sample images keep their own licences, listed above.
